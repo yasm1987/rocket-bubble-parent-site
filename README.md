@@ -1,27 +1,19 @@
-# 火箭泡英语口语馆 静态网站版
+# 火箭泡英语口语馆 静态网站版 V3
 
-这是最稳定的版本：只有 `index.html` 一个网页文件，不需要 npm，不需要 build，不会出现构建失败。
+修复内容：
+1. 表单可提交到 Netlify Forms 后台
+2. 提交成功后跳转到 `/thank-you.html`
+3. 手机/微信浏览器再次进入时强制回到首页顶部，不会停留在 `#booking` 或页面中间
 
-## GitHub 上传
+上传文件：
+- index.html
+- thank-you.html
+- README.md
 
-把本文件夹里的 `index.html` 和 `README.md` 上传到 GitHub 仓库根目录。
-
-## Netlify 部署设置
-
-方式一：连接 GitHub 自动部署
-
-- Build command：留空，不要填
+Netlify 设置：
+- Build command：留空
 - Publish directory：留空，或填 `.`
 - Base directory：留空
 
-方式二：Netlify 手动部署
-
-- Netlify → Add new site → Deploy manually
-- 直接把本文件夹拖进去
-
-## 预约试听数据
-
-表单名：trial-booking
-
-Netlify 后台：
-Site → Forms → trial-booking
+表单后台：
+Netlify → Site → Forms → trial-booking
